@@ -2,6 +2,7 @@
 
 Provides navigation and function buttons to manage a java.sql.ResultSet.
 Does some preliminary processing when a button is pressed and then fires an ActionEvent.  The type of further processing required can be determined by examining the ActionCommand of the event.
+![ButtonBar](images/ButtonBar.png)
 
 ## Buttons
 * First - moves the ResultSet to the first record.  First and Previous buttons are disabled.  Sends ActionCommand "RECORD_CHANGED"
