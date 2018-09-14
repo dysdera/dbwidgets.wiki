@@ -14,7 +14,7 @@ Does some preliminary processing when a button is pressed and then fires an Acti
 * Next - moves to next record.  If on the last record Next and Last buttons are disabled.  Sends ActionCommand "RECORD_CHANGED"
 * Last - moves to last record.  Next and Last buttons are disabled.  Sends ActionCommand "RECORD_CHANGED"
 
-An absolute record can be chosen by entering the number in the Record text box and pressing return.  Non numeric values are ignored.  If the value entered is greater than the record count the ResultSet is moved to the last record.
+An absolute record can be chosen by entering a number in the Record text box and pressing return.    Sends ActionCommand "RECORD_CHANGED".  Non numeric values are ignored.  If the value entered is greater than the record count the ResultSet is moved to the last record.
 
 ## Use
 
